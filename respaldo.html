@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guía básica para cuidar perros, gatos, conejos y otras mascotas.">
+  <title>Consejos para animales | P.V.A</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="P.V.A, inicio">
+      <span class="brand-mark" aria-hidden="true">🐾</span>
+      <span>P.V.A<span class="brand-dot">.</span><small>CLÍNICA VETERINARIA</small></span>
+    </a>
+    <label class="search-box">
+      <span aria-hidden="true">⌕</span>
+      <input id="site-search" type="search" placeholder="Buscar cuidados..." aria-label="Buscar en la página">
+    </label>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a class="nav-link" href="index.html">Inicio</a>
+      <a class="nav-link active" href="animales.html">Consejos para animales</a>
+      <a class="nav-cta" href="index.html#agenda">Agendar cita <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="guide-hero">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> PEQUEÑOS CONSEJOS, GRANDES CUIDADOS</p>
+      <h1>Cada mascota es única.<br><span>Su cuidado también.</span></h1>
+      <p>Una guía sencilla para conocer mejor a tus compañeros y darles una vida saludable y feliz.</p>
+      <a class="button button-primary" href="index.html#agenda">¿Tienes dudas? Agenda una cita <span aria-hidden="true">→</span></a>
+      <div class="guide-decoration" aria-hidden="true">🐾</div>
+    </section>
+
+    <section class="animal-guides section-wrap">
+      <div class="section-heading">
+        <div><p class="eyebrow">CONSEJOS PARA EL DÍA A DÍA</p><h2>Aprende a cuidarlos</h2></div>
+        <p class="guide-caption">Busca por especie o tema para encontrar consejos.</p>
+      </div>
+      <div class="animal-grid">
+        <article class="animal-card searchable-card" data-search="perro perros paseo ejercicio alimentación vacunas">
+          <div class="animal-illustration animal-dog" aria-hidden="true">🐕</div>
+          <div class="animal-content"><span class="animal-label">EL MEJOR AMIGO</span><h3>Perros</h3><p>Los paseos diarios, el juego y una rutina estable ayudan a mantenerlos activos y tranquilos.</p><ul><li>Agua fresca disponible durante todo el día.</li><li>Usa correa en los paseos y recoge sus desechos.</li><li>Consulta con veterinaria sobre vacunas y antiparasitarios.</li></ul></div>
+        </article>
+        <article class="animal-card searchable-card" data-search="gato gatos felino arenero comida juego vacunas">
+          <div class="animal-illustration animal-cat" aria-hidden="true">🐈</div>
+          <div class="animal-content"><span class="animal-label">EXPLORADORES CURIOSOS</span><h3>Gatos</h3><p>Un entorno seguro, espacios para explorar y momentos de juego favorecen su bienestar.</p><ul><li>Mantén limpio su arenero y en un lugar tranquilo.</li><li>Ofrécele rascadores y juguetes apropiados.</li><li>Programa revisiones aunque viva dentro de casa.</li></ul></div>
+        </article>
+        <article class="animal-card searchable-card" data-search="conejo conejos roedor heno dientes jaula">
+          <div class="animal-illustration animal-rabbit" aria-hidden="true">🐇</div>
+          <div class="animal-content"><span class="animal-label">DULCES Y DELICADOS</span><h3>Pequeños animales</h3><p>Conejos y otras mascotas pequeñas necesitan espacio, una dieta adecuada y manejo cuidadoso.</p><ul><li>Pregunta qué alimentos son seguros para su especie.</li><li>Proporciónales un espacio limpio y con buena ventilación.</li><li>Acude con un profesional que atienda animales exóticos.</li></ul></div>
+        </article>
+      </div>
+      <p class="guide-disclaimer">Estos consejos son generales y no sustituyen una valoración veterinaria. Cada mascota puede necesitar cuidados distintos.</p>
+      <div class="no-results" id="no-results" hidden>No encontramos consejos con esa búsqueda. Prueba con otra palabra.</div>
+    </section>
+
+    <section class="care-banner">
+      <span class="care-banner-icon" aria-hidden="true">💚</span>
+      <div><p class="eyebrow">UN BUEN COMIENZO</p><h2>La prevención también es amor.</h2><p>Una revisión a tiempo puede marcar una gran diferencia.</p></div>
+      <a class="button button-light" href="index.html#agenda">Agenda una visita <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">🐾</span><span>P.V.A<span class="brand-dot">.</span><small>CLÍNICA VETERINARIA</small></span></a>
+    <p>Hecho con cariño para quienes nos esperan en casa. <span aria-hidden="true">♥</span></p>
+    <a class="footer-link" href="index.html#agenda">Agenda tu visita ↗</a>
+  </footer>
+</body>
+</html>

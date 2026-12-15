@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Agenda una cita y conoce los servicios de Huellitas, tu clínica veterinaria.">
+  <title>Huellitas | Clínica veterinaria</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Huellitas, inicio">
+      <span class="brand-mark" aria-hidden="true">🐾</span>
+      <span>P.C.V<span class="brand-dot">.</span><small>PROGRAMA CLÍNICA VETERINARIA</small></span>
+    </a>
+    <label class="search-box">
+      <span aria-hidden="true">⌕</span>
+      <input id="site-search" type="search" placeholder="Buscar servicios..." aria-label="Buscar en la página">
+    </label>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a class="nav-link active" href="index.html">Inicio</a>
+      <a class="nav-link" href="animales.html">Consejos para animales</a>
+      <a class="nav-cta" href="#agenda">Agendar cita <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> CUIDAMOS A QUIENES MÁS QUIERES</p>
+        <h1>Su bienestar<br>es nuestra <span>vocación.</span></h1>
+        <p class="hero-description">Atención veterinaria cercana y profesional para que cada cola siga moviéndose feliz.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#agenda">Reserva una cita <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="animales.html">Conoce más sobre animales <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="avatar-stack" aria-hidden="true"><i>🐶</i><i>🐱</i><i>🐰</i></span><span><strong>En buenas manos</strong><br>Atención con mucho cariño</span></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Ilustración de una mascota feliz">
+        <div class="sun-shape"></div>
+        <div class="hero-pet" aria-hidden="true">🐕</div>
+        <div class="floating-card"><span class="heart-icon">♥</span><span><strong>Un cuidado</strong><br>hecho con amor</span></div>
+        <span class="sparkle sparkle-one" aria-hidden="true">✦</span>
+        <span class="sparkle sparkle-two" aria-hidden="true">✳</span>
+      </div>
+    </section>
+
+    <section class="services section-wrap" id="servicios">
+      <div class="section-heading">
+        <div><p class="eyebrow">TODO PARA SU SALUD</p><h2>Un cuidado completo</h2></div>
+        <a class="text-link" href="animales.html">Ver consejos de cuidado <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="service-grid">
+        <article class="service-card searchable-card" data-search="consulta revisión veterinario salud">
+          <span class="service-icon icon-peach" aria-hidden="true">🩺</span><h3>Consulta general</h3><p>Revisiones y orientación para cuidar su salud en cada etapa.</p><span class="card-arrow" aria-hidden="true">↗</span>
+        </article>
+        <article class="service-card searchable-card" data-search="vacunas prevención vacunación">
+          <span class="service-icon icon-lilac" aria-hidden="true">💉</span><h3>Vacunación</h3><p>Protección y seguimiento para mantener al día sus vacunas.</p><span class="card-arrow" aria-hidden="true">↗</span>
+        </article>
+        <article class="service-card searchable-card" data-search="baño higiene estética cuidado">
+          <span class="service-icon icon-mint" aria-hidden="true">🫧</span><h3>Higiene y cuidado</h3><p>Baño, corte de uñas y cuidados para que se sienta genial.</p><span class="card-arrow" aria-hidden="true">↗</span>
+        </article>
+        <article class="service-card searchable-card" data-search="nutrición alimentación dieta">
+          <span class="service-icon icon-yellow" aria-hidden="true">🥣</span><h3>Nutrición</h3><p>Consejos de alimentación adaptados a sus necesidades.</p><span class="card-arrow" aria-hidden="true">↗</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="appointment-section" id="agenda">
+      <div class="appointment-wrap">
+        <div class="appointment-intro">
+          <p class="eyebrow">ESTAMOS PARA AYUDAR</p>
+          <h2>Agendemos su<br><span>próxima visita.</span></h2>
+          <p>Completa los datos y añade una cita a tu agenda. ¡Nos encantará conocer a tu compañero!</p>
+          <div class="clinic-hours"><span aria-hidden="true">◷</span><span><strong>Horario de atención</strong><br>Lunes a sábado · 9:00 a 18:00</span></div>
+        </div>
+        <div class="appointment-panel">
+          <form id="appointment-form">
+            <div class="form-heading"><h3>Solicitar una cita</h3><span>Todos los campos son obligatorios</span></div>
+            <div class="form-grid">
+              <label>Tu nombre<input name="owner" type="text" placeholder="Ej. María López" required maxlength="60"></label>
+              <label>Nombre de tu mascota<input name="pet" type="text" placeholder="Ej. Luna" required maxlength="40"></label>
+              <label>Tipo de mascota
+                <select name="species" required>
+                  <option value="" disabled selected>Selecciona una opción</option>
+                  <option>Perro</option><option>Gato</option><option>Otro</option>
+                </select>
+              </label>
+              <label>Motivo de consulta
+                <select name="reason" required>
+                  <option value="" disabled selected>Selecciona un servicio</option>
+                  <option>Consulta general</option><option>Vacunación</option><option>Higiene y cuidado</option><option>Nutrición</option><option>Otro</option>
+                </select>
+              </label>
+              <label>Fecha<input name="date" type="date" required></label>
+              <label>Hora
+                <select name="time" required>
+                  <option value="" disabled selected>Elige una hora</option>
+                  <option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option>
+                </select>
+              </label>
+            </div>
+            <button class="button button-primary submit-button" type="submit">Añadir a mi agenda <span aria-hidden="true">→</span></button>
+            <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          </form>
+          <div class="agenda-list">
+            <div class="agenda-heading"><h3>Próximas citas</h3><span id="appointment-count">0 citas</span></div>
+            <div id="appointment-list" class="appointment-list"><p class="empty-state">Todavía no tienes citas. ¡Agenda la primera!</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">🐾</span><span>huellitas<span class="brand-dot">.</span><small>CLÍNICA VETERINARIA</small></span></a>
+    <p>Hecho con cariño para quienes nos esperan en casa. <span aria-hidden="true">♥</span></p>
+    <a class="footer-link" href="animales.html">Guía de animales ↗</a>
+    <a href="file:///C:/AppServ/www/Ejercisios/proyect.html" >Regresar</a><br>
+  </footer>
+</body>
+</html>
